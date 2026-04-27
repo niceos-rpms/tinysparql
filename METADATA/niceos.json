@@ -1,0 +1,127 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:tinysparql:tinysparql:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "dbus-run-session",
+      "asciidoc",
+      "gcc",
+      "gettext",
+      "gi-docgen",
+      "libstemmer-devel",
+      "meson",
+      "pkgconfig(avahi-glib)",
+      "pkgconfig(dbus-1)",
+      "pkgconfig(gobject-introspection-1.0)",
+      "pkgconfig(icu-i18n)",
+      "pkgconfig(icu-uc)",
+      "pkgconfig(json-glib-1.0)",
+      "pkgconfig(libsoup-3.0)",
+      "pkgconfig(libxml-2.0)",
+      "pkgconfig(sqlite3)",
+      "python3-gobject-introspection",
+      "systemd-rpm-macros",
+      "vala"
+    ],
+    "Obsoletes": [
+      "libtracker-sparql < 3.8",
+      "tracker < 3.8",
+      "tracker-devel < 3.8"
+    ],
+    "Provides": [
+      "libtracker-sparql = 3.9.2-1",
+      "libtracker-sparql(x86-64) = 3.9.2-1",
+      "tracker = 3.9.2-1",
+      "tracker(x86-64) = 3.9.2-1"
+    ],
+    "Requires": [
+      "libtinysparql(x86-64) = 3.9.2-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/tinysparql@3.9.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0e815797158a63a27aa058a4be562ee25ff36ba07aaf60075ec1722f2ea18af4",
+  "metadata_format": 2,
+  "package_dir": "tinysparql",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/tinysparql.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "tinysparql-3.9.2.tar.xz",
+        "gost12": "969ebc9416fc1f91fa5a732cf9c89e3f002e469d6ff7111c39e55638b8709cfb",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "tinysparql-3.9.2.tar.xz",
+        "remote_url": "https://download.gnome.org/sources/tinysparql/3.9/tinysparql-3.9.2.tar.xz",
+        "sha256": "14ce039024135e181022bcce4b1aad2e00377dd9c7d812b98391ccfc756dad8e",
+        "size": 2111352,
+        "token": "https://download.gnome.org/sources/tinysparql/3.9/tinysparql-3.9.2.tar.xz",
+        "wanted": "tinysparql-3.9.2.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.9.2-1",
+    "gost12": "c36976d4576e2d3a75ed429401b8ed3fe843338a712c843683876b2cdfd20598",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "tinysparql",
+    "preprocessed_sha256": "013d98705e6fb42be486c201aba2b1b1dacda0d2e1ea5f05c6ddc50a67d750f4",
+    "release": "1",
+    "sha256": "cc0b165b68f0d9ff5d47f8e0ba3bd5de1842a7172ac1cedaa609b14017a6ae6b",
+    "summary": "Desktop-neutral metadata database and search tool",
+    "url": "https://gnome.pages.gitlab.gnome.org/tinysparql/",
+    "version": "3.9.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.gnome.org",
+      "gnome.pages.gitlab.gnome.org"
+    ]
+  }
+}

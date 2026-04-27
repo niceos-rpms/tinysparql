@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gnome.pages.gitlab.gnome.org/tinysparql/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "tinysparql",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tinysparql"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.9.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cc0b165b68f0d9ff5d47f8e0ba3bd5de1842a7172ac1cedaa609b14017a6ae6b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0e815797158a63a27aa058a4be562ee25ff36ba07aaf60075ec1722f2ea18af4"
+        }
+      ],
+      "purl": "pkg:rpm/tinysparql@3.9.2-1",
+      "type": "library",
+      "version": "3.9.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "14ce039024135e181022bcce4b1aad2e00377dd9c7d812b98391ccfc756dad8e"
+        }
+      ],
+      "name": "tinysparql-3.9.2.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://download.gnome.org/sources/tinysparql/3.9/tinysparql-3.9.2.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "tinysparql-3.9.2.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gnome.pages.gitlab.gnome.org/tinysparql/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "tinysparql",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tinysparql"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.9.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cc0b165b68f0d9ff5d47f8e0ba3bd5de1842a7172ac1cedaa609b14017a6ae6b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0e815797158a63a27aa058a4be562ee25ff36ba07aaf60075ec1722f2ea18af4"
+        }
+      ],
+      "purl": "pkg:rpm/tinysparql@3.9.2-1",
+      "type": "library",
+      "version": "3.9.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
